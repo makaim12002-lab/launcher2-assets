@@ -1,9 +1,0 @@
-{
-  "enabled": true,
-  "grace_hours": 72,
-  "message": "Доступ приостановлен. Обратитесь к диспетчеру.",
-  "allowed_codes": ["KUR-001", "KUR-002", "KUR-003"],
-  "revoked_codes": [],
-   "db_url": "https://raw.githubusercontent.com/makaim12002-lab/launcher2-assets/main/addresses.db.gz",
-   "db_version": "20260218-2"
-}
